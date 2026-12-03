@@ -524,7 +524,6 @@ ul.task-list li input[type="checkbox"] {
   </ul></li>
   <li><a href="#web-pwa-y-despliegue" id="toc-web-pwa-y-despliegue" class="nav-link" data-scroll-target="#web-pwa-y-despliegue">Web, PWA y despliegue</a>
   <ul class="collapse">
-  <li><a href="#aviso-proxy-habría-rechazado-dominios-desconocidos-o-rechazó" id="toc-aviso-proxy-habría-rechazado-dominios-desconocidos-o-rechazó" class="nav-link" data-scroll-target="#aviso-proxy-habría-rechazado-dominios-desconocidos-o-rechazó">Aviso «Proxy: habría rechazado dominios desconocidos» (o «rechazó»)</a></li>
   <li><a href="#justo-tras-subir-cambios-algún-vídeo-tarda-un-rato" id="toc-justo-tras-subir-cambios-algún-vídeo-tarda-un-rato" class="nav-link" data-scroll-target="#justo-tras-subir-cambios-algún-vídeo-tarda-un-rato">Justo tras subir cambios, algún vídeo tarda un rato</a></li>
   <li><a href="#la-app-no-se-actualiza-service-worker-viejo" id="toc-la-app-no-se-actualiza-service-worker-viejo" class="nav-link" data-scroll-target="#la-app-no-se-actualiza-service-worker-viejo">La app no se actualiza (Service Worker viejo)</a></li>
   <li><a href="#compartir-la-votación-daba-404-votatokencard" id="toc-compartir-la-votación-daba-404-votatokencard" class="nav-link" data-scroll-target="#compartir-la-votación-daba-404-votatokencard">Compartir la votación daba 404 (<code>/vota/:token/card</code>)</a></li>
@@ -835,15 +834,6 @@ Warning
 </section>
 <section id="web-pwa-y-despliegue" class="level2">
 <h2 class="anchored" data-anchor-id="web-pwa-y-despliegue">Web, PWA y despliegue</h2>
-<section id="aviso-proxy-habría-rechazado-dominios-desconocidos-o-rechazó" class="level3">
-<h3 class="anchored" data-anchor-id="aviso-proxy-habría-rechazado-dominios-desconocidos-o-rechazó">Aviso «Proxy: habría rechazado dominios desconocidos» (o «rechazó»)</h3>
-<p><strong>Qué es:</strong> el proxy de vídeo solo baja de dominios que el servidor conoce por sus fuentes: tu catálogo, lo que resuelve (ok.ru) y las listas de esos vídeos. El aviso enumera los dominios desconocidos que se pidieron en las últimas 24 h, con cuántas veces. Se cierra solo cuando dejan de pedirse.</p>
-<p><strong>Qué hacer:</strong></p>
-<ul>
-<li><strong>No reconoces ninguno:</strong> no hace falta hacer nada. Es alguien que intentó usar tu servidor para ver vídeo de otra web.</li>
-<li><strong>Reconoces uno como tuyo</strong> (el de un canal o un vídeo): con «habría rechazado» todavía no se corta nada; no cierres el proxy y avisa. Con «rechazó» ese canal o vídeo ha dejado de verse: vuelve al modo aviso (<code>PROXY_DESTINOS=aviso</code> en el servidor, ver <code>DEPLOY.md</code>) y avisa.</li>
-</ul>
-</section>
 <section id="justo-tras-subir-cambios-algún-vídeo-tarda-un-rato" class="level3">
 <h3 class="anchored" data-anchor-id="justo-tras-subir-cambios-algún-vídeo-tarda-un-rato">Justo tras subir cambios, algún vídeo tarda un rato</h3>
 <p><strong>Causa:</strong> al actualizar la web, las cachés quedan “frías” y el <strong>calentador</strong> tarda unos minutos en repoblarlas.</p>
