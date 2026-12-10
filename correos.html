@@ -467,7 +467,11 @@ ul.task-list li input[type="checkbox"] {
   <li><a href="#cómo-se-envían-dominio-propio-autenticado" id="toc-cómo-se-envían-dominio-propio-autenticado" class="nav-link active" data-scroll-target="#cómo-se-envían-dominio-propio-autenticado">Cómo se envían: dominio propio autenticado</a></li>
   <li><a href="#lista-negra-de-correo-rebotes-y-quejas" id="toc-lista-negra-de-correo-rebotes-y-quejas" class="nav-link" data-scroll-target="#lista-negra-de-correo-rebotes-y-quejas">Lista negra de correo (rebotes y quejas)</a></li>
   <li><a href="#tipos-de-correo" id="toc-tipos-de-correo" class="nav-link" data-scroll-target="#tipos-de-correo">Tipos de correo</a></li>
-  <li><a href="#newsletter-personalizado" id="toc-newsletter-personalizado" class="nav-link" data-scroll-target="#newsletter-personalizado">Newsletter personalizado</a></li>
+  <li><a href="#newsletter-personalizado" id="toc-newsletter-personalizado" class="nav-link" data-scroll-target="#newsletter-personalizado">Newsletter personalizado</a>
+  <ul class="collapse">
+  <li><a href="#progreso-lotes-y-despliegues" id="toc-progreso-lotes-y-despliegues" class="nav-link" data-scroll-target="#progreso-lotes-y-despliegues">Progreso, lotes y despliegues</a></li>
+  <li><a href="#tope-diario-en-pausa-hasta-mañana" id="toc-tope-diario-en-pausa-hasta-mañana" class="nav-link" data-scroll-target="#tope-diario-en-pausa-hasta-mañana">Tope diario: «En pausa hasta mañana»</a></li>
+  </ul></li>
   <li><a href="#informativo-con-ia" id="toc-informativo-con-ia" class="nav-link" data-scroll-target="#informativo-con-ia">Informativo con IA</a>
   <ul class="collapse">
   <li><a href="#borradores-guardar-y-retomar-un-informativo" id="toc-borradores-guardar-y-retomar-un-informativo" class="nav-link" data-scroll-target="#borradores-guardar-y-retomar-un-informativo">Borradores: guardar y retomar un informativo</a></li>
@@ -632,9 +636,19 @@ Important
 <ul>
 <li>Se arma <strong>por usuario</strong> según lo que ve; <strong>no repite</strong> contenido en una ventana de <strong>28 días</strong>.</li>
 <li>Si un usuario tiene <strong>menos de 3</strong> cosas nuevas que enseñarle, se le <strong>salta</strong> ese ciclo (no se le manda un correo casi vacío).</li>
-<li>Envío con freno gradual: ~3 s entre correos y ~30 s entre lotes, para no saturar al proveedor. El <strong>tamaño de lote</strong> y la <strong>periodicidad</strong> se ajustan en <strong><a href="./configuracion.html">Ajustes › Newsletter</a></strong>.</li>
-<li>El envío corre <strong>en la app</strong> (no en una cola persistente): si se reinicia a mitad, el resto se pierde → <strong>no despliegues mientras hay un newsletter en curso</strong>.</li>
+<li>Envío con freno gradual: ~3 s entre correos y ~30 s entre lotes, para no saturar al proveedor. El <strong>tamaño del lote</strong> es automático; la <strong>periodicidad</strong> se ajusta en <strong><a href="./configuracion.html">Ajustes › Newsletter</a></strong>.</li>
+<li>El envío guarda por dónde va: si la app se reinicia a mitad (un despliegue), <strong>sigue al arrancar</strong> desde el siguiente usuario, sin repetir a nadie (ver «Progreso, lotes y despliegues», abajo).</li>
 </ul>
+<section id="progreso-lotes-y-despliegues" class="level3">
+<h3 class="anchored" data-anchor-id="progreso-lotes-y-despliegues">Progreso, lotes y despliegues</h3>
+<p>Mientras sale una newsletter o un informativo, <strong>Ajustes › Newsletter</strong> enseña su progreso («Enviando…», enviados de total, fallidos y una barra), que se actualiza solo aunque recargues la página. Al terminar dice «Completado» y se quita a las 12 horas. En el informativo, mientras envía, el progreso sale en lugar de su explicación.</p>
+<p>Los dos salen en <strong>lotes automáticos</strong>: cada envío se reparte en unos 20 lotes, nunca de menos de 50 ni de más de 200 correos, con 3 segundos entre correo y correo y 30 entre lote y lote. Para 2.000 personas son lotes de 100 y tarda unas 1 h 50 min. Lo que marca el ritmo son los 3 segundos (unos 1.000 correos por hora): el lote solo decide cada cuánto se descansa. El progreso dice de cuánto son los lotes de ese envío.</p>
+</section>
+<section id="tope-diario-en-pausa-hasta-mañana" class="level3">
+<h3 class="anchored" data-anchor-id="tope-diario-en-pausa-hasta-mañana">Tope diario: «En pausa hasta mañana»</h3>
+<p>Para no acabar en la carpeta de spam, hay un <strong>máximo de correos masivos al día</strong> (Ajustes › Newsletter › <strong>Tope de correos al día</strong>; por defecto <strong>4.000</strong>, por debajo de los 5.000 a partir de los que Gmail se pone más estricto). Cuentan la newsletter, los informativos y los avisos de mantenimiento; <strong>no cuentan</strong> los correos de la cuenta (verificar el correo, código de acceso, recuperar la contraseña, bienvenida) ni los avisos de estreno.</p>
+<p>Si un día se llega al tope, la newsletter o el informativo que esté saliendo <strong>se pausa</strong>: el progreso dice «En pausa hasta mañana a las 9:00» y sale una alerta. <strong>No hay que hacer nada</strong>: al día siguiente a las 9:00 (hora de Madrid) sigue solo desde el siguiente, sin repetir a nadie. Mientras está en pausa no se puede empezar otro envío del mismo tipo. Los avisos de mantenimiento cuentan, pero no se pausan nunca, porque son urgentes. Con <strong>0</strong> no hay tope. <strong>Se puede desplegar a mitad</strong>: el envío guarda por dónde va y, al volver a arrancar la app, sigue desde el siguiente sin repetir a nadie (el progreso dice «siguió tras un reinicio»).</p>
+</section>
 </section>
 <section id="informativo-con-ia" class="level2">
 <h2 class="anchored" data-anchor-id="informativo-con-ia">Informativo con IA</h2>

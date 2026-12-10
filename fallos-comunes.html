@@ -492,6 +492,7 @@ ul.task-list li input[type="checkbox"] {
   <li><a href="#correos" id="toc-correos" class="nav-link" data-scroll-target="#correos">Correos</a>
   <ul class="collapse">
   <li><a href="#no-se-envían-los-correos" id="toc-no-se-envían-los-correos" class="nav-link" data-scroll-target="#no-se-envían-los-correos">No se envían los correos</a></li>
+  <li><a href="#la-newsletter-o-el-informativo-se-quedó-a-medias" id="toc-la-newsletter-o-el-informativo-se-quedó-a-medias" class="nav-link" data-scroll-target="#la-newsletter-o-el-informativo-se-quedó-a-medias">La newsletter o el informativo se quedó a medias</a></li>
   <li><a href="#a-un-usuario-no-le-llega-ningún-correo" id="toc-a-un-usuario-no-le-llega-ningún-correo" class="nav-link" data-scroll-target="#a-un-usuario-no-le-llega-ningún-correo">A un usuario no le llega NINGÚN correo</a></li>
   <li><a href="#el-webhook-de-rebotes-no-marca-a-nadie" id="toc-el-webhook-de-rebotes-no-marca-a-nadie" class="nav-link" data-scroll-target="#el-webhook-de-rebotes-no-marca-a-nadie">El webhook de rebotes no marca a nadie</a></li>
   <li><a href="#el-correo-con-ia-tarda-o-falla" id="toc-el-correo-con-ia-tarda-o-falla" class="nav-link" data-scroll-target="#el-correo-con-ia-tarda-o-falla">El correo con IA tarda o falla</a></li>
@@ -709,7 +710,13 @@ Note
 <h3 class="anchored" data-anchor-id="no-se-envían-los-correos">No se envían los correos</h3>
 <p><strong>Síntoma:</strong> newsletter o avisos que no llegan.</p>
 <p><strong>Causa:</strong> faltan credenciales <code>EMAIL_USER</code> / <code>EMAIL_PASS</code>, o el usuario tiene <strong>menos de 6</strong> cosas nuevas que enseñarle (el newsletter personalizado <strong>salta</strong> ese ciclo).</p>
-<p><strong>Solución:</strong> revisa las credenciales del entorno; recuerda la ventana de <strong>28 días</strong> anti-repetición y el <strong>tamaño de lote</strong>/periodicidad en <strong><a href="./configuracion.html">Ajustes</a></strong>.</p>
+<p><strong>Solución:</strong> revisa las credenciales del entorno; recuerda la ventana de <strong>28 días</strong> anti-repetición y la <strong>periodicidad</strong> en <strong><a href="./configuracion.html">Ajustes</a></strong> (el tamaño del lote es automático y no hace que un correo no llegue).</p>
+</section>
+<section id="la-newsletter-o-el-informativo-se-quedó-a-medias" class="level3">
+<h3 class="anchored" data-anchor-id="la-newsletter-o-el-informativo-se-quedó-a-medias">La newsletter o el informativo se quedó a medias</h3>
+<p><strong>Síntoma:</strong> el progreso no avanza y dice «En pausa hasta mañana a las 9:00»; en Alertas, «…: en pausa hasta mañana».</p>
+<p><strong>Causa:</strong> ese día ya salieron tantos correos masivos como el <strong>Tope de correos al día</strong> de Ajustes (por defecto 4.000).</p>
+<p><strong>Solución:</strong> ninguna: sigue solo al día siguiente a las 9:00, sin repetir a nadie. Ver <strong><a href="./correos.html">Correos</a></strong>.</p>
 </section>
 <section id="a-un-usuario-no-le-llega-ningún-correo" class="level3">
 <h3 class="anchored" data-anchor-id="a-un-usuario-no-le-llega-ningún-correo">A un usuario no le llega NINGÚN correo</h3>

@@ -659,7 +659,8 @@ ul.task-list li input[type="checkbox"] {
 <p>Envío del boletín personalizado (ver <strong><a href="./correos.html">Correos</a></strong>).</p>
 <ul>
 <li><strong>Periodicidad (días)</strong> — máximo entre correos a un mismo usuario (por defecto <strong>7</strong>).</li>
-<li><strong>Tamaño del lote</strong> — cuántos correos por tanda (por defecto <strong>10</strong>).</li>
+<li><strong>Tamaño del lote</strong> — <strong>automático</strong>, no se escribe: cada envío se reparte en unos 20 lotes, nunca de menos de 50 ni de más de 200 correos (2.000 personas → lotes de 100; 14 → un lote de 50). Aquí se ven los dos de hoy: «Newsletter: lotes de N» (va a los pendientes) e «Informativo: lotes de N» (va a todos). El de cada envío sale también en su progreso («Lotes de N»).</li>
+<li><strong>Tope de correos al día</strong> — tope de <strong>correos masivos</strong> al día (newsletter, informativos y avisos de mantenimiento); por defecto <strong>4.000</strong>, <strong>0 = sin tope</strong>. Debajo dice cuántos van hoy. Al llegar, la newsletter y el informativo se pausan y siguen solos al día siguiente a las 9:00 (ver <strong><a href="./correos.html">Correos</a></strong>).</li>
 <li><strong>Incluir usuarios bloqueados</strong> — normalmente no.</li>
 <li>Botones: <strong>Vista previa</strong> (con plantilla A/B/C), <strong>Prueba</strong> (a un email concreto), <strong>Enviar Newsletter</strong>, y <strong>Redactar informativo con IA</strong> (redacta un anuncio con Gemini).</li>
 </ul>
