@@ -513,6 +513,17 @@
     ]
   },
   {
+    "objectID": "cartelera.html#aviso-de-guía-en-alertas",
+    "href": "cartelera.html#aviso-de-guía-en-alertas",
+    "title": "Cartelera (guía de TV)",
+    "section": "Aviso de guía en Alertas",
+    "text": "Aviso de guía en Alertas\nEn Alertas sale un aviso de tipo Cartelera, “Guía de otro canal”, cuando el nombre del canal y el de su guía no tienen nada en común (p. ej. un canal de Telemundo con la guía de un canal de películas). Se cierra solo al arreglarlo. → Cambiar y, en el buscador, escribe el nombre real del canal con su país o ciudad (el buscador no entiende abreviaturas como «PR»); si no aparece ninguna, Quitar.\nPoner una guía a un canal que estaba en “Programación continua” le quita esa marca.",
+    "crumbs": [
+      "Para el usuario",
+      "Cartelera (guía de TV)"
+    ]
+  },
+  {
     "objectID": "cartelera.html#el-orden-de-los-canales",
     "href": "cartelera.html#el-orden-de-los-canales",
     "title": "Cartelera (guía de TV)",
