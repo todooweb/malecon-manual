@@ -473,7 +473,7 @@
     "href": "cartelera.html#destacados-de-hoy",
     "title": "Cartelera (guía de TV)",
     "section": "Destacados de hoy",
-    "text": "Destacados de hoy\nEn la Cartelera, arriba, “Destacados de hoy” propone una selección del día (elegida por IA): un destacado grande más una lista de otros. Cada uno lleva “Ver ahora” (si está en directo) o la campana “Avísame” (si todavía no ha empezado).",
+    "text": "Destacados de hoy\nEn la Cartelera, arriba, “Destacados de hoy” propone una selección del día (elegida por IA): un destacado grande más una lista de otros. Cada uno lleva “Ver ahora” (si está en directo) o la campana “Avísame” (si todavía no ha empezado). Si está en directo, en vez de la hora de inicio pone hasta qué hora dura. No se proponen como destacados los bloques de relleno de varios días (sin programa real).",
     "crumbs": [
       "Para el usuario",
       "Cartelera (guía de TV)"
