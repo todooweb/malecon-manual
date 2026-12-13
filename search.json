@@ -550,7 +550,7 @@
     "href": "cartelera.html#canales-de-pluto-automático",
     "title": "Cartelera (guía de TV)",
     "section": "Canales de Pluto (automático)",
-    "text": "Canales de Pluto (automático)\nLos canales de Pluto se mapean solos, sin buscar nada: el sistema saca el identificador exacto del enlace del canal, así que siempre acierta la guía correcta. Si añades canales Pluto nuevos, obtienen su guía en la siguiente actualización.",
+    "text": "Canales de Pluto (automático)\nLos canales de Pluto se mapean solos, sin buscar nada: el sistema saca el identificador exacto del enlace del canal, así que siempre acierta la guía correcta.\n\nAl guardar un canal de Pluto nuevo, o al cambiarle el enlace, se le pone su guía en ese momento y se bajan sus programas (si Pluto no responde, la guía queda puesta y los programas llegan en la vuelta diaria).\nSi la guía cambia, se borran los programas de la anterior y se cancelan los «Avísame» de programas que ya no salen.\nEn “Elegir guía”, la del enlace del canal sale la primera con la marca “Compatible”, aunque se llame distinto (por ejemplo, hay dos guías «Runtime»: la buena es la marcada).\nLos canales que marcaste como “Programación continua” no se tocan: tu decisión manda.",
     "crumbs": [
       "Para el usuario",
       "Cartelera (guía de TV)"
