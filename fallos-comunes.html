@@ -467,6 +467,8 @@ ul.task-list li input[type="checkbox"] {
   <li><a href="#reproducción-películas-y-series" id="toc-reproducción-películas-y-series" class="nav-link active" data-scroll-target="#reproducción-películas-y-series">Reproducción (películas y series)</a>
   <ul class="collapse">
   <li><a href="#sin-conexión-en-el-reproductor-o-los-vídeos-se-cortan" id="toc-sin-conexión-en-el-reproductor-o-los-vídeos-se-cortan" class="nav-link" data-scroll-target="#sin-conexión-en-el-reproductor-o-los-vídeos-se-cortan">“Sin conexión” en el reproductor, o «los vídeos se cortan»</a></li>
+  <li><a href="#un-canal-se-queda-sin-subtítulos-de-golpe" id="toc-un-canal-se-queda-sin-subtítulos-de-golpe" class="nav-link" data-scroll-target="#un-canal-se-queda-sin-subtítulos-de-golpe">Un canal se queda sin subtítulos de golpe</a></li>
+  <li><a href="#un-canal-de-pluto-cifrado-no-arranca" id="toc-un-canal-de-pluto-cifrado-no-arranca" class="nav-link" data-scroll-target="#un-canal-de-pluto-cifrado-no-arranca">Un canal de Pluto cifrado no arranca</a></li>
   <li><a href="#fuente-no-disponible-en-una-película-embed" id="toc-fuente-no-disponible-en-una-película-embed" class="nav-link" data-scroll-target="#fuente-no-disponible-en-una-película-embed">“FUENTE NO DISPONIBLE” en una película (embed)</a></li>
   <li><a href="#de-golpe-fallan-embeds-y-canales-directos" id="toc-de-golpe-fallan-embeds-y-canales-directos" class="nav-link" data-scroll-target="#de-golpe-fallan-embeds-y-canales-directos">De golpe fallan embeds <strong>y</strong> canales directos</a></li>
   <li><a href="#pantalla-negra-al-abrir-el-reproductor" id="toc-pantalla-negra-al-abrir-el-reproductor" class="nav-link" data-scroll-target="#pantalla-negra-al-abrir-el-reproductor">Pantalla negra al abrir el reproductor</a></li>
@@ -579,6 +581,17 @@ Tip
 <p><strong>Síntoma:</strong> a mitad de una película o canal sale “Sin conexión · Seguirá cuando vuelva la señal”, o alguien dice que los vídeos se cortan.</p>
 <p><strong>Causa:</strong> la conexión del móvil se cortó (en Cuba, típico de ETECSA al cambiar de dirección). No es la fuente ni el servidor: el reproductor ha comprobado que nuestro servidor tampoco le contesta.</p>
 <p><strong>Qué hacer:</strong> nada; en cuanto vuelve la señal sigue solo en el mismo punto. Si con buena conexión sale “Fuente no disponible”, ese sí es el caso de abajo (enlace roto o canal caído). Ver <a href="./app-offline.html">App, offline y conexiones lentas</a>.</p>
+</section>
+<section id="un-canal-se-queda-sin-subtítulos-de-golpe" class="level3">
+<h3 class="anchored" data-anchor-id="un-canal-se-queda-sin-subtítulos-de-golpe">Un canal se queda sin subtítulos de golpe</h3>
+<p><strong>Síntoma:</strong> viendo un canal (sobre todo de Pluto) los subtítulos desaparecen y en el menú <strong>CC</strong> sale «Off», pero el vídeo sigue.</p>
+<p><strong>Causa:</strong> el subtítulo que manda el canal no llegó. Antes eso tumbaba el canal entero con “Fuente no disponible”; ahora el reproductor apaga los subtítulos y sigue con el vídeo.</p>
+<p><strong>Qué hacer:</strong> nada. La persona puede volver a encenderlos en <strong>CC</strong>; si siguen sin llegar, se apagan otra vez. Los subtítulos de las películas (ok.ru y los de «CC español») van por otro camino y no cambian.</p>
+</section>
+<section id="un-canal-de-pluto-cifrado-no-arranca" class="level3">
+<h3 class="anchored" data-anchor-id="un-canal-de-pluto-cifrado-no-arranca">Un canal de Pluto cifrado no arranca</h3>
+<p><strong>Síntoma:</strong> un canal de Pluto en directo (deportes, Comedy Central…) se queda en negro sin dar error.</p>
+<p><strong>Causa antigua (arreglada el 17-12-2026):</strong> Pluto manda la llave para descifrar el vídeo etiquetada como si fuera una lista, y el servidor la «reescribía» y la rompía. Ahora el servidor mira lo que trae el fichero, no solo su etiqueta. Si vuelve a pasar, es otra causa: pruébalo viéndolo (ADR-0008).</p>
 </section>
 <section id="fuente-no-disponible-en-una-película-embed" class="level3">
 <h3 class="anchored" data-anchor-id="fuente-no-disponible-en-una-película-embed">“FUENTE NO DISPONIBLE” en una película (embed)</h3>
