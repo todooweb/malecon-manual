@@ -1342,7 +1342,7 @@
     "href": "cartelera.html#guía-por-canal",
     "title": "Cartelera (guía de TV)",
     "section": "Guía por canal",
-    "text": "Guía por canal\nDebajo, cada canal muestra:\n\nAhora — el programa en emisión, con una barra de progreso.\nA continuación — lo siguiente y a qué hora.\nFiltros por género (Deportes, Noticias, Documentales…) y por día (Hoy / Mañana / …).\n“Ver día” — despliega la parrilla completa del día, hora por hora.",
+    "text": "Guía por canal\nDebajo, cada canal muestra:\n\nAhora — el programa en emisión, con una barra de progreso.\nA continuación — lo siguiente y a qué hora.\nFiltros por género (Deportes, Noticias, Documentales…) y por día (Hoy / Mañana / …).\n“Ver día” — despliega la parrilla completa del día, hora por hora.\nEl icono de Mi Lista guarda el canal. Con cuenta, tus canales guardados salen arriba, en el grupo “Mi Lista”. Sin cuenta, el icono invita a crear la cuenta (“Empezar ›” o “¿Ya tienes cuenta? Entrar”).\n\nEn “Todo” sale una sola lista con los canales intercalados por categoría; para ver solo una, pulsa su botón (Cine, Series…). Primero van los que tienen horario; los que no tienen guía salen detrás como “Programación continua”. El orden cambia cada día (ver El orden de los canales).",
     "crumbs": [
       "Para el usuario",
       "Cartelera (guía de TV)"
@@ -1364,7 +1364,7 @@
     "href": "cartelera.html#dar-guía-a-un-canal-paso-a-paso",
     "title": "Cartelera (guía de TV)",
     "section": "Dar guía a un canal (paso a paso)",
-    "text": "Dar guía a un canal (paso a paso)\n\nAbre Canales › “Guía de canales” y busca el canal.\nSi está en Mapeables con una buena sugerencia → pulsa “Generar”. Baja la parrilla al momento y pasa a Con guía.\nSi la sugerencia no convence, o el canal está en Sin guía disponible → pulsa el canal y usa el buscador (elige una guía con parrilla).\nSi ninguna guía coincide con lo que emite → “Dejar como Programación continua” (mejor eso que una parrilla equivocada).\nAsigna la categoría (género) del canal para que caiga en el filtro correcto de la cartelera.\nAjusta su posición con las flechas ▲▼ (arriba salen los que quieres destacar).",
+    "text": "Dar guía a un canal (paso a paso)\n\nAbre Canales › “Guía de canales” y busca el canal.\nSi está en Mapeables con una buena sugerencia → pulsa “Generar”. Baja la parrilla al momento y pasa a Con guía.\nSi la sugerencia no convence, o el canal está en Sin guía disponible → pulsa el canal y usa el buscador (elige una guía con parrilla).\nSi ninguna guía coincide con lo que emite → “Dejar como Programación continua” (mejor eso que una parrilla equivocada).\nAsigna la categoría (género) del canal para que caiga en el filtro correcto de la cartelera.\nNo hace falta colocarlo: un canal recién añadido sale el primero de su categoría durante 7 días.",
     "crumbs": [
       "Para el usuario",
       "Cartelera (guía de TV)"
@@ -1386,7 +1386,7 @@
     "href": "cartelera.html#el-orden-de-los-canales",
     "title": "Cartelera (guía de TV)",
     "section": "El orden de los canales",
-    "text": "El orden de los canales\n¿Moviste un canal y no sale donde lo pusiste? En Cartelera · guía de canales cada canal tiene dos flechas para subirlo o bajarlo. Ese orden es el que ve el público en Cartelera, de arriba abajo: el canal que pongas el primero sale el primero.\n\nLo que colocas a mano manda siempre, tenga el canal parrilla o no. Un canal de Programación continua puesto en el primer puesto sale el primero, y su ficha sigue diciendo “Programación continua”.\nLo que no tocas se ordena solo: primero los canales con parrilla, después los de programación continua, y dentro de cada grupo por número de visualizaciones.",
+    "text": "El orden de los canales\nDesde el 20-12-2026 (ADR-0050) nadie ordena a mano la Cartelera ni En Vivo: el orden lo calcula la app cada día a las 00:05 (hora de Madrid), al arrancar y cuando das de alta, activas o cambias de categoría un canal.\n\nPor categoría, intercalando: una de cada categoría por vuelta, en el orden de los botones (Entretenimiento, Cine, Documentales, Series, Música, Deportes, Noticias, Infantil, Educativo).\nRota cada día dentro de cada categoría: un día empieza por un canal y al siguiente por el siguiente, para que todos pasen por arriba.\nRecién añadidos (7 días o menos): los primeros de su categoría, sin etiqueta.\nCon cuenta, en la Cartelera, los de Mi Lista salen arriba (solo para quien los guardó).\n\nInicio, la portada, el Zapping y Mi Lista siguen con el campo “Orden” de la ficha del canal, como siempre.",
     "crumbs": [
       "Para el usuario",
       "Cartelera (guía de TV)"

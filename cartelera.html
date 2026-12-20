@@ -539,7 +539,9 @@ ul.task-list li input[type="checkbox"] {
 <li><strong>A continuación</strong> — lo siguiente y a qué hora.</li>
 <li><strong>Filtros</strong> por género (Deportes, Noticias, Documentales…) y por día (<strong>Hoy / Mañana / …</strong>).</li>
 <li><strong>“Ver día”</strong> — despliega la <strong>parrilla completa</strong> del día, hora por hora.</li>
+<li>El <strong>icono de Mi Lista</strong> guarda el canal. Con cuenta, tus canales guardados salen <strong>arriba</strong>, en el grupo <strong>“Mi Lista”</strong>. Sin cuenta, el icono invita a crear la cuenta (<strong>“Empezar ›”</strong> o <strong>“¿Ya tienes cuenta? Entrar”</strong>).</li>
 </ul>
+<p>En <strong>“Todo”</strong> sale <strong>una sola lista</strong> con los canales intercalados por categoría; para ver solo una, pulsa su botón (Cine, Series…). Primero van los que tienen horario; los que no tienen guía salen detrás como <strong>“Programación continua”</strong>. El orden cambia cada día (ver <a href="#el-orden-de-los-canales">El orden de los canales</a>).</p>
 </section>
 <section id="avísame-alarmas" class="level2">
 <h2 class="anchored" data-anchor-id="avísame-alarmas">Avísame (alarmas)</h2>
@@ -552,15 +554,16 @@ ul.task-list li input[type="checkbox"] {
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
 <p><img src="images/cartelera-admin.png" class="img-fluid figure-img"></p>
-<figcaption>El diálogo “Guía de canales”: los mapeados con su fuente, las flechas para reordenar y “Programación continua”.</figcaption>
+<figcaption>El diálogo “Guía de canales”: los mapeados con su fuente y su posición de hoy, y “Programación continua”.</figcaption>
 </figure>
 </div>
 <p>El diálogo agrupa los canales en:</p>
 <ul>
-<li><strong>Con guía</strong> — ya mapeados, con su <strong>fuente</strong> y nº de programas próximos. Las <strong>flechas ▲▼</strong> ajustan el <strong>orden</strong> en que aparecen en la cartelera (por defecto, por visualizaciones del canal). <strong>“Cambiar”</strong> pone otra guía y <strong>borra la programación de la anterior</strong> (y los “Avísame” de programas que ya no salen); <strong>“Quitar”</strong> la retira.</li>
+<li><strong>Con guía</strong> — ya mapeados, con su <strong>fuente</strong>, nº de programas próximos y su <strong>posición de hoy</strong> («#4»). El orden no se toca aquí: lo calcula la app (ver más abajo). <strong>“Cambiar”</strong> pone otra guía y <strong>borra la programación de la anterior</strong> (y los “Avísame” de programas que ya no salen); <strong>“Quitar”</strong> la retira.</li>
 <li><strong>Mapeables</strong> — el sistema <strong>sugiere</strong> una guía por el nombre (con un nivel de confianza). <strong>“Generar”</strong> acepta la sugerencia y baja la parrilla al momento; <strong>“Otra”</strong> abre el buscador para elegir a mano.</li>
-<li><strong>Sin guía disponible</strong> — canales sin sugerencia automática. Pulsa uno para <strong>buscarle una guía a mano</strong>.</li>
+<li><strong>Sin guía disponible</strong> — canales sin sugerencia automática. Pulsa uno para <strong>buscarle una guía a mano</strong>. Los que llevan <strong>«Fuera»</strong> son los que quitaste tú: no salen en la Cartelera.</li>
 </ul>
+<p><strong>“Quitar”</strong> borra la programación del canal y lo <strong>saca de la Cartelera</strong> (sigue en En Vivo). Los canales sin guía que no has quitado salen en la Cartelera como <strong>“Programación continua”</strong>. Para que uno quitado vuelva, ponle guía o márcalo como “Programación continua”. La guía automática de Pluto <strong>no</strong> vuelve a ponérsela sola; si le cambias el enlace, sí.</p>
 <section id="dar-guía-a-un-canal-paso-a-paso" class="level2">
 <h2 class="anchored" data-anchor-id="dar-guía-a-un-canal-paso-a-paso">Dar guía a un canal (paso a paso)</h2>
 <ol type="1">
@@ -569,7 +572,7 @@ ul.task-list li input[type="checkbox"] {
 <li>Si la sugerencia no convence, o el canal está en <strong>Sin guía disponible</strong> → pulsa el canal y usa el <strong>buscador</strong> (elige una guía <strong>con parrilla</strong>).</li>
 <li>Si <strong>ninguna</strong> guía coincide con lo que emite → <strong>“Dejar como Programación continua”</strong> (mejor eso que una parrilla equivocada).</li>
 <li>Asigna la <strong>categoría</strong> (género) del canal para que caiga en el filtro correcto de la cartelera.</li>
-<li>Ajusta su posición con las <strong>flechas ▲▼</strong> (arriba salen los que quieres destacar).</li>
+<li>No hace falta colocarlo: un canal recién añadido sale <strong>el primero de su categoría</strong> durante 7 días.</li>
 </ol>
 </section>
 <section id="aviso-de-guía-en-alertas" class="level2">
@@ -579,11 +582,14 @@ ul.task-list li input[type="checkbox"] {
 </section>
 <section id="el-orden-de-los-canales" class="level2">
 <h2 class="anchored" data-anchor-id="el-orden-de-los-canales">El orden de los canales</h2>
-<p>¿Moviste un canal y no sale donde lo pusiste? En <strong>Cartelera · guía de canales</strong> cada canal tiene dos flechas para <strong>subirlo o bajarlo</strong>. Ese orden es el que ve el público en <strong>Cartelera</strong>, de arriba abajo: el canal que pongas el primero sale el primero.</p>
+<p>Desde el 20-12-2026 (ADR-0050) <strong>nadie ordena a mano</strong> la Cartelera ni <strong>En Vivo</strong>: el orden lo calcula la app <strong>cada día a las 00:05</strong> (hora de Madrid), al arrancar y cuando das de alta, activas o cambias de categoría un canal.</p>
 <ul>
-<li><strong>Lo que colocas a mano manda siempre</strong>, tenga el canal parrilla o no. Un canal de <em>Programación continua</em> puesto en el primer puesto sale el primero, y su ficha sigue diciendo “Programación continua”.</li>
-<li><strong>Lo que no tocas</strong> se ordena solo: primero los canales con parrilla, después los de programación continua, y dentro de cada grupo por número de visualizaciones.</li>
+<li><strong>Por categoría</strong>, intercalando: una de cada categoría por vuelta, en el orden de los botones (Entretenimiento, Cine, Documentales, Series, Música, Deportes, Noticias, Infantil, Educativo).</li>
+<li><strong>Rota cada día</strong> dentro de cada categoría: un día empieza por un canal y al siguiente por el siguiente, para que todos pasen por arriba.</li>
+<li><strong>Recién añadidos</strong> (7 días o menos): los primeros de su categoría, sin etiqueta.</li>
+<li>Con cuenta, en la Cartelera, <strong>los de Mi Lista</strong> salen arriba (solo para quien los guardó).</li>
 </ul>
+<p><strong>Inicio, la portada, el Zapping y Mi Lista</strong> siguen con el campo <strong>“Orden”</strong> de la ficha del canal, como siempre.</p>
 </section>
 <section id="el-buscador-de-guías" class="level2">
 <h2 class="anchored" data-anchor-id="el-buscador-de-guías">El buscador de guías</h2>
