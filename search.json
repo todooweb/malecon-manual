@@ -1045,7 +1045,7 @@
     "href": "empezar.html#crear-cuenta",
     "title": "Empezar: crear cuenta y entrar",
     "section": "Crear cuenta",
-    "text": "Crear cuenta\nPulsa Empezar → “Crea tu cuenta gratis”. Pide:\n\nNombre completo — al menos 3 letras; puede llevar números («Juan2»), pero no símbolos ni el correo. Si no vale, sale «Nombre no válido. Escribe al menos 3 letras; puedes usar números y espacios.» (el mismo aviso para cualquier fallo).\nEmail (si vienes de una invitación, sale ya rellenado y marcado)\nContraseña — la regla es: mínimo una mayúscula, un número y sin símbolos.\n\nBotón “Empezar ahora”. Si el correo ya existe, te lo dice.\n\n\n\nLa pantalla de registro: “Crea tu cuenta gratis”.",
+    "text": "Crear cuenta\nPulsa Empezar → “Crea tu cuenta gratis”. Pide:\n\nNombre completo — al menos 3 letras; puede llevar números («Juan2»), pero no símbolos ni el correo. Si no vale, sale «Nombre no válido. Escribe al menos 3 letras; puedes usar números y espacios.» (el mismo aviso para cualquier fallo).\nEmail (si vienes de una invitación, sale ya rellenado y marcado)\nContraseña — la regla es: mínimo 6 caracteres, una mayúscula y un número; puede llevar símbolos.\n\nBotón “Empezar ahora”. Si el correo ya existe, te lo dice.\n\n\n\nLa pantalla de registro: “Crea tu cuenta gratis”.",
     "crumbs": [
       "Para el usuario",
       "Empezar"
@@ -1078,7 +1078,7 @@
     "href": "empezar.html#recuperar-la-contraseña",
     "title": "Empezar: crear cuenta y entrar",
     "section": "Recuperar la contraseña",
-    "text": "Recuperar la contraseña\nDesde “¿Olvidaste tu contraseña?”:\n\nEscribes tu email → llega un código.\nLo introduces y eliges nueva contraseña (misma regla: 1 mayúscula, 1 número, sin símbolos).\nConfirmas y listo — te devuelve al login.",
+    "text": "Recuperar la contraseña\nDesde “¿Olvidaste tu contraseña?”:\n\nEscribes tu email → llega un código.\nLo introduces y eliges nueva contraseña (misma regla: mínimo 6 caracteres, 1 mayúscula y 1 número; puede llevar símbolos).\nConfirmas y listo — te devuelve al login.",
     "crumbs": [
       "Para el usuario",
       "Empezar"
